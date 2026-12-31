@@ -30,9 +30,10 @@ const App = () => {
   // console.log(user); < ----- direct save hot nahi ye local storage la  
 
   // localStorage.setItem('user',JSON.stringify(user)) he use kela tr object madheye save zalela data string madheye save hoto
-
+ 
+  // save kele la data disto 
  const user = JSON.parse(localStorage.getItem('user'))
- console.log(user);
+ console.log(user); // print hoty console la 
  
 //  console.log(typeof(user)); // type sangto data cha for ex string in console 
   
